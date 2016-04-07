@@ -1,0 +1,73 @@
+#Installation (linux/debian)
+_<h2>1.Installation Apache webserver</h2>_
+
+
+    root@debian# apt-get install apache2
+
+_<h2>2. Installation de Php5 avec Apache</h2>_
+
+
+    root@debian# apt-get install php5-common libapache2-mod-php5 php5-cli
+
+_<h2>3. Redémarrer le serveur Apache</h2>_
+
+
+    root@debian# service apache stop
+    root@debian# service apache2 start
+
+*ou en une seule ligne : root@debian# service apache2 restart*
+
+_<h2>4. Installation de Git</h2>_
+
+
+    root@debian# apt-get install git
+
+_<h2>5. Installation de MongoDB 3.x.x</h2>_
+
+
+    root@debian# apt-key adv --keyserver keyserver.ubuntu.com --recv 7F0CEB10
+    root@debian# echo "deb http://repo.mongodb.org/apt/debian wheezy/mongodb-org/3.0 main" | tee /etc/apt/sources.list.d/mongodb-org-3.0.list
+    root@debian# apt-get update
+    root@debian# apt-get install -y mongodb-org
+
+_<h2>6. Extension PHP(PHP-Pear, PHP-Dev) pour le support de MongoDB</h2>_
+
+
+    root@debian# apt-get install php-pear
+    root@debian# apt-get install php5-dev
+    root@debian# pecl install mongo
+
+*Ajouter l'extension "Mongo" dans le fichier de configuration pour l'interpréteur PHP en ligne de commande:*
+
+
+    root@debian# echo "extension=mongo.so" >> /etc/php5/cli/php.ini
+
+*Ajouter l'extension "Mongo" dans le fichier configuration du PHP sous forme de module Apache:*
+
+
+    root@debian# echo "extension=mongo.so" >> /etc/php5/apache2/php.ini
+
+_<h2>7. Télécharger et installer CBSDPlatform</h2>_
+
+*Se mettre dans le répertoire de serveur web:*
+
+
+    root@debian# cd /var/www/html/
+
+*Récupérer le projet existant sur GitHub:*
+
+
+    root@debian# git clone https://github.com/Biobanques/cbsd_platform.git
+
+_<h2>8. Configurer l'application</h2>_
+
+Pour que tout fonctionne correctement,le serveur web doit avoir accès en écriture sur les répertoires suivants :
+  *  /protected/runtime
+  *  /assets
+
+Créer le CommonProperties.php:
+
+
+    root@debian# cp /var/www/html/cbsd_platform/webapp/protected/components/CommonProperties_default.php /var/www/html/cbsd_platform/webapp/protected/components/CommonProperties.php
+
+Ouvrir le nouveau fichier avec un éditeur de texte, et suivre les instructions pour remplir le fichier de configuration avec vos informations.
