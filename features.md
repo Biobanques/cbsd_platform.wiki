@@ -30,4 +30,4 @@ Accessible uniquement à l'administrateur.
 - Gestion des fiches: *Affiche la liste des fiches, avec un bouton de mise à jour et de suppression. Un lien est cliquable pour créer une nouvelle fiche et un autre lien pour faire une recherche avancée.*
 - Gestion des blocs: *Affiche la liste des blocs, avec un bouton de mise à jour et de suppression. Chaque bloc contient une ou plusieurs questions. Un lien est cliquable pour créer un nouveau bloc et un autre lien pour faire une recherche avancée.*
 - Gestion des droits: *Affiche la liste des profils disponibles pour chaque type de fiche, avec un bouton de mise à jour des droits d'accès. Un lien est cliquable pour faire une recherche avancée.*
-- Log système: *Affiche la liste des traces des actions utilisateurs
+- Log système: *Affiche la liste des traces des actions utilisateurs.*
