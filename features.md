@@ -7,13 +7,14 @@ Accessible à tous les utilisateurs authentifiés.
 ###1. Recherche patient
 Formulaire de recherche de patient. Tous les champs doivent être obligatoirement renseignés.
 
+Après la saisie du prénom, noms de naissance, date de naissance du patient, il y a le processus de vérification du patient côté serveur identité patient. Si le patient existe, rapatriement des informations côté application du patient. Vérification des droits de l'utilisateur sur ce patient. Si le patient existe mais l'utilisateur n'a aucun droit, alors l'utilisateur ne doit pas pouvoir lire les fiches existantes du patient.
 
 ###2. Ajouter un nouveau patient
 Formulaire d'ajout de patient si le résultat de la recherche de patient ne retourne pas de patient.
 Les champs supplémentaires "Nom d'usage", "Genre", "Source" doivent être renseignés.
 
 ###3. Affichage des fiches du patient
-Après la saisie du prénom, noms de naissance, date de naissance du patient, il y a le processus de vérification du patient côté serveur identité patient. Si le patient existe, rapatriement des informations côté application du patient. Vérification des droits de l'utilisateur sur ce patient. Si le patient existe mais l'utilisateur n'a aucun droit, alors l'utilisateur ne doit pas pouvoir lire les fiches existantes du patient.
+Affiche les informations du patient et les fiches associées à ce patient en fonction du profil de l'utilisateur connecté.
 
 ##Liste des fiches disponibles
 Accessible à tous les profils utilisateurs sauf aux profils cliniciens.
@@ -24,3 +25,9 @@ Possibilité d'exporter le résultat de la recherche en format CSV ou XLS.
 
 ##Administration
 Accessible uniquement à l'administrateur.
+- Gestion des utilisateurs: *Affiche la liste des utilisateurs, avec un bouton de mise à jour et de suppression. Un lien est cliquable pour créer un nouvel utilisateur et un autre lien pour faire une recherche avancée.*
+- Gestion des formulaires: *Affiche la liste des formulaires, avec un bouton de mise à jour et de suppression. Un lien est cliquable pour créer un nouveau formulaire et un autre lien pour faire une recherche avancée.*
+- Gestion des fiches: *Affiche la liste des fiches, avec un bouton de mise à jour et de suppression. Un lien est cliquable pour créer une nouvelle fiche et un autre lien pour faire une recherche avancée.*
+- Gestion des blocs: *Affiche la liste des blocs, avec un bouton de mise à jour et de suppression. Chaque bloc contient une ou plusieurs questions. Un lien est cliquable pour créer un nouveau bloc et un autre lien pour faire une recherche avancée.*
+- Gestion des droits: *Affiche la liste des profils disponibles pour chaque type de fiche, avec un bouton de mise à jour des droits d'accès. Un lien est cliquable pour faire une recherche avancée.*
+- Log système: *Affiche la liste des traces des actions utilisateurs
