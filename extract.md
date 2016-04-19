@@ -1,4 +1,4 @@
-###Solution 1: 
+###Solution 1: *Interrogation via l'onglet de recherche des fiches disponibles.*
 
 
 
