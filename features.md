@@ -45,15 +45,6 @@ Pour créer une fiche, sélectionnez dans la liste déroulante le formulaire dé
 Remplissez le formulaire puis cliquez sur "Enregistrer".
 [[images/form.png|alt=form]]
 
-##Liste des fiches disponibles
-Accessible à tous les profils utilisateurs sauf aux profils cliniciens.
-
-Liste les fiches disponibles. La recherche avancée permet d'appliquer un filtre sur les données (N° anonymat, Nom de l'utilisateur, Type de formulaire, Nom du formulaire, Date d'examen, Date de saisie, Ajouter une ou plusieurs questions).
-
-Possibilité d'exporter le résultat de la recherche en format CSV ou XLS.
-
-[[images/listefiches.png|alt=listefiches]]
-
 ##Administration
 Accessible uniquement à l'administrateur.
 - Gestion des utilisateurs: *Affiche la liste des utilisateurs, avec un bouton de mise à jour et de suppression. Un lien est cliquable pour créer un nouvel utilisateur et un autre lien pour faire une recherche avancée.*
