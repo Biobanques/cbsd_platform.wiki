@@ -75,13 +75,19 @@ Ouvrir le nouveau fichier avec un éditeur de texte, et suivre les instructions 
 _<h2>9. Configurer le cron tasks</h2>_
 
 - Pour envoyer un email:
+
 Ajoutez le cron tasks pour envoyer un email. Par exemple tous les 5 minutes, sous environnement Unix , tapez crontab -e dans la console et ajoutez:
 
 */5 * * * * /var/www/html/cbsd_platform/webapp/protected/yiic sendmail
 
-- Pour importer les items provenant de la base FileMaker:
+- Pour importer les items provenant de la base FileMaker (disponible seulement si les fichiers sont présents dans le dossier d'import):
+
 Ajoutez le cron tasks pour importer les items provenant de la base FileMaker. Par exemple tous les 5 minutes, sous environnement Unix , tapez crontab -e dans la console et ajoutez:
 
 */5 * * * * /var/www/html/cbsd_platform/webapp/protected/yiic importpatient
 
 NB: Le fichier de la base FileMaker doit être placé dans le dossier "files" (défini par défaut dans le CommonProperties.php).
+
+La commande va scanner dans le dossier défini et importer le contenu des fichiers xml détecté.
+
+Les fichiers importés seront sauvegardé dans un sous-dossier appelé "treated", les données qui n'ont pas pu être importé seront sauvegardé dans un sous-dossier appelé "not_imported" sous forme d'un fichier texte.
