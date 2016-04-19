@@ -18,7 +18,7 @@ Les champs supplémentaires "Nom d'usage", "Genre", "Source" doivent être rense
 [[images/createpatient.png|alt=createpatient]]
 
 ###3. Affichage des fiches du patient
-Affiche les informations du patient et les fiches associées à ce patient en fonction du profil de l'utilisateur connecté:
+Affiche les informations du patient et les fiches associées à ce patient en fonction du profil de l'utilisateur connecté. On pourra alors soit saisir une nouvelle fiche, soit modifier une fiche existante, soit supprimer une fiche existante (toute suppression de fiche est précédée d'une demande de confirmation):
 
 [[images/affichepatient.png|alt=affichepatient]]
 
@@ -35,6 +35,14 @@ Affiche les informations du patient et les fiches associées à ce patient en fo
 [[images/chercheur.png|alt=chercheur]]
 
 ###4. Créer une nouvelle fiche
+
+Cette option n'apparaît pas avec le profil administrateur et chercheur.
+
+Pour créer une fiche, sélectionnez dans la liste déroulante le formulaire désiré et cliquez sur le bouton "Saisir".
+[[images/createFiche.png|alt=createFiche]]
+
+Remplissez le formulaire puis cliquez sur "Enregistrer".
+[[images/form.png|alt=form]]
 
 ##Liste des fiches disponibles
 Accessible à tous les profils utilisateurs sauf aux profils cliniciens.
