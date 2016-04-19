@@ -7,14 +7,34 @@ Accessible à tous les utilisateurs authentifiés.
 ###1. Recherche patient
 Formulaire de recherche de patient. Tous les champs doivent être obligatoirement renseignés.
 
+[[images/recherchepatient.png|alt=recherchepatient]]
+
 Après la saisie du prénom, noms de naissance, date de naissance du patient, il y a le processus de vérification du patient côté serveur identité patient. Si le patient existe, rapatriement des informations côté application du patient. Vérification des droits de l'utilisateur sur ce patient. Si le patient existe mais l'utilisateur n'a aucun droit, alors l'utilisateur ne doit pas pouvoir lire les fiches existantes du patient.
 
 ###2. Ajouter un nouveau patient
 Formulaire d'ajout de patient si le résultat de la recherche de patient ne retourne pas de patient.
 Les champs supplémentaires "Nom d'usage", "Genre", "Source" doivent être renseignés.
 
+[[images/createpatient.png|alt=createpatient]]
+
 ###3. Affichage des fiches du patient
-Affiche les informations du patient et les fiches associées à ce patient en fonction du profil de l'utilisateur connecté.
+Affiche les informations du patient et les fiches associées à ce patient en fonction du profil de l'utilisateur connecté:
+
+[[images/affichepatient.png|alt=affichepatient]]
+
+- Pour le profil Clinicien:
+[[images/clinicien.png|alt=clinicien]]
+
+- Pour le profil Généticien:
+[[images/geneticien.png|alt=geneticien]]
+
+- Pour le profil Neuropathologique:
+[[images/neuropath.png|alt=neuropathologique]]
+
+- Pour le profil Chercheur:
+[[images/chercheur.png|alt=chercheur]]
+
+###4. Créer une nouvelle fiche
 
 ##Liste des fiches disponibles
 Accessible à tous les profils utilisateurs sauf aux profils cliniciens.
