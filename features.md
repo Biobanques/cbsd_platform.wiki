@@ -39,6 +39,7 @@ Affiche les informations du patient et les fiches associées à ce patient en fo
 Cette option n'apparaît pas avec le profil administrateur et chercheur.
 
 Pour créer une fiche, sélectionnez dans la liste déroulante le formulaire désiré et cliquez sur le bouton "Saisir".
+
 [[images/createFiche.png|alt=createFiche]]
 
 Remplissez le formulaire puis cliquez sur "Enregistrer".
@@ -48,6 +49,7 @@ Remplissez le formulaire puis cliquez sur "Enregistrer".
 Accessible à tous les profils utilisateurs sauf aux profils cliniciens.
 
 Liste les fiches disponibles. La recherche avancée permet d'appliquer un filtre sur les données (N° anonymat, Nom de l'utilisateur, Type de formulaire, Nom du formulaire, Date d'examen, Date de saisie, Ajouter une ou plusieurs questions).
+
 Possibilité d'exporter le résultat de la recherche en format CSV ou XLS.
 
 [[images/listefiches.png|alt=listefiches]]
