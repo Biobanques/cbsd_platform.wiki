@@ -71,3 +71,9 @@ Créer le CommonProperties.php:
     root@debian# cp /var/www/html/cbsd_platform/webapp/protected/components/CommonProperties_default.php /var/www/html/cbsd_platform/webapp/protected/components/CommonProperties.php
 
 Ouvrir le nouveau fichier avec un éditeur de texte, et suivre les instructions pour remplir le fichier de configuration avec vos informations.
+
+_<h2>9. Configurer le cron tasks</h2>_
+
+Ajoutez le cron tasks pour envoyer un email. Par exemple tous les 5 minutes, sous environnement Unix , tapez crontab -e dans la console et ajoutez:
+
+*/5 * * * * /var/www/html/cbsd_platform/webapp/protected/yiic sendmail
