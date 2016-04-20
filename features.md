@@ -45,6 +45,14 @@ Pour créer une fiche, sélectionnez dans la liste déroulante le formulaire dé
 Remplissez le formulaire puis cliquez sur "Enregistrer".
 [[images/form.png|alt=form]]
 
+###4. Vue HTML de la fiche
+Une vue HTML est disponible pour avoir une vue globale sur la fiche.
+[[images/html_form.png|alt=vue_html]]
+
+###5. Export PDF de la fiche
+
+[[images/pdf_form.png|alt=export_pdf]]
+
 ##Administration
 Accessible uniquement à l'administrateur.
 - Gestion des utilisateurs: *Affiche la liste des utilisateurs, avec un bouton de mise à jour et de suppression. Un lien est cliquable pour créer un nouvel utilisateur et un autre lien pour faire une recherche avancée.*
