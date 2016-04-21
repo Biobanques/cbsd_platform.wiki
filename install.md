@@ -1,7 +1,9 @@
 #Configuration requise
 - Système: Debian 8.0 64 bits ou supérieure
+- CPU: 2,4 GHz Dual-Core
 - Mémoire vive: 4Go de RAM
-- Disque dur: 20Go
+- Disque dur: 20Go d'espace libre
+- Serveur: SMTP
 - Apache version 2.4 ou supérieure
 - PHP version 5.5 ou supérieure
 - MySQL version 5 ou supérieure
