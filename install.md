@@ -1,3 +1,11 @@
+#Configuration requise
+- Système: Debian 8.0 ou supérieure
+- Apache 2.4 ou supérieure
+- PHP 5.5 ou supérieure
+- MySQL 5 ou supérieure
+- Mémoire: 4Go de RAM
+- Disque dur: 20Go
+
 #Installation (linux/debian)
 _<h2>1.Installation Apache webserver</h2>_
 
