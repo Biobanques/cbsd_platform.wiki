@@ -24,7 +24,7 @@ _<h2>3. Redémarrer le serveur Apache</h2>_
     root@debian# service apache stop
     root@debian# service apache2 start
 
-*ou en une seule ligne : root@debian# service apache2 restart*
+*ou en une seule ligne : service apache2 restart*
 
 _<h2>4. Installation de Git</h2>_
 
