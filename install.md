@@ -1,10 +1,11 @@
 #Configuration requise
-- Système: Debian 8.0 ou supérieure
-- Apache 2.4 ou supérieure
-- PHP 5.5 ou supérieure
-- MySQL 5 ou supérieure
-- Mémoire: 4Go de RAM
+- Système: Debian 8.0 64 bits ou supérieure
+- Mémoire vive: 4Go de RAM
 - Disque dur: 20Go
+- Apache version 2.4 ou supérieure
+- PHP version 5.5 ou supérieure
+- MySQL version 5 ou supérieure
+- MongoDB version 3.0 ou supérieure
 
 #Installation (linux/debian)
 _<h2>1.Installation Apache webserver</h2>_
@@ -30,7 +31,7 @@ _<h2>4. Installation de Git</h2>_
 
     root@debian# apt-get install git
 
-_<h2>5. Installation de MongoDB 3.x.x</h2>_
+_<h2>5. Installation de MongoDB 3.x.x (dernière version disponible)</h2>_
 
 
     root@debian# apt-key adv --keyserver keyserver.ubuntu.com --recv 7F0CEB10
