@@ -95,9 +95,11 @@ Ajoutez le cron tasks pour envoyer un email. Par exemple tous les 5 minutes, sou
 
 Ajoutez le cron tasks pour importer les items provenant de la base FileMaker. Par exemple tous les 5 minutes, sous environnement Unix , tapez crontab -e dans la console et ajoutez:
 
-*/5 * * * * /var/www/html/cbsd_platform/webapp/protected/yiic importpatient
+*/5 * * * * /var/www/html/cbsd_platform/webapp/protected/yiic importneuropathanonyme (fichiers anonymes)
 
-NB: Le fichier de la base FileMaker doit être placé dans le dossier "files" (défini par défaut dans le CommonProperties.php).
+*/5 * * * * /var/www/html/cbsd_platform/webapp/protected/yiic importneuropathnominatif (fichiers nominatifs)
+
+NB: Les fichiers de la base FileMaker doivent être placé dans le dossier "files/anonyme" pour les données anonymes, et dans le dossier "files/nominatif" pour les données nominatifs (défini par défaut dans le CommonProperties.php).
 
 La commande va scanner dans le dossier défini et importer le contenu des fichiers xml détecté.
 
