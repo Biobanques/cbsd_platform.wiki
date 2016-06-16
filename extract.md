@@ -10,7 +10,7 @@ NB: Pour l'ajout d'une ou plusieurs questions, il faut sélectionner la question
 
 [[images/listefiches.png|alt=listefiches]]
 
-Possibilité d'exporter le résultat de la recherche en format CSV. (le format XLS n'est pas encore disponible)
+Possibilité d'exporter le résultat de la recherche en format CSV ou en SQL.
 
 
 [[images/export_csv.png|alt=export_csv]]
