@@ -44,7 +44,7 @@ Pour créer une fiche, sélectionnez dans la liste déroulante le formulaire dé
 
 [[images/createFiche.png|alt=createFiche]]
 
-Remplissez le formulaire puis cliquez sur "Enregistrer".
+Remplissez la fiche puis cliquez sur "Enregistrer".
 [[images/form.png|alt=form]]
 
 ###4. Vue HTML de la fiche
