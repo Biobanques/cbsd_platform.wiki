@@ -27,9 +27,11 @@ Affiche les informations du patient et les fiches associées à ce patient en fo
 
 - Pour le profil Généticien:
 [[images/geneticien.png|alt=geneticien]]
+Le généticien ne peut créer qu'une seule même fiche génétique pour chaque patient.
 
 - Pour le profil Neuropathologique:
 [[images/neuropath.png|alt=neuropathologique]]
+Le neuropathologiste ne peut créer qu'une seule même fiche neuropathologique pour chaque patient.
 
 - Pour le profil Chercheur:
 [[images/chercheur.png|alt=chercheur]]
