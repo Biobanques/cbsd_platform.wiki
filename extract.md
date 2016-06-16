@@ -2,7 +2,7 @@
 
 Accessible à tous les profils utilisateurs sauf aux profils cliniciens.
 
-Liste les fiches disponibles. La recherche avancée permet d'appliquer un filtre sur les données (N° anonymat, Nom de l'utilisateur, Type de formulaire, Nom du formulaire, Date d'examen, Date de saisie, Ajouter une ou plusieurs questions).
+Liste les fiches disponibles. La recherche avancée permet d'appliquer un filtre sur les données (N° anonymat, Nom de l'utilisateur, Type de formulaire, Nom du formulaire, Date d'examen, Date de saisie, Ajouter une ou plusieurs questions). Le filtre "OU" est disponible lorsqu'un champ a plusieurs valeurs, il suffit de saisir les valeurs dans le champ séparé par une virgule (exemple: Type de formulaire = "clinique,genetique").
 
 [[images/add_question.png|alt=add_question]]
 
