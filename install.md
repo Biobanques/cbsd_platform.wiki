@@ -5,20 +5,25 @@
 - Disque dur: 20Go d'espace libre
 - Serveur: SMTP
 - Apache version 2.4 ou supérieure
-- PHP version 5.5 ou supérieure
+- PHP version 5.6 ou supérieure
 - MySQL version 5 ou supérieure
 - MongoDB version 3.0 ou supérieure
 
 #Installation (linux/debian)
-_<h2>1.Installation Apache webserver</h2>_
+_<h2>1. Installation Apache webserver, PHP5, Mysql</h2>_
 
 
     root@debian# apt-get install apache2
+    root@debian# add-apt-repository ppa:ondrej/php5-5.6
+    root@debian# apt-get update
+    root@debian# upgrade
+    root@debian# apt-get install php5
+    root@debian# php5-common mysql-server libapache2-mod-php5 php5-cli php5-mysql php5-curl
 
-_<h2>2. Installation de Php5 avec Apache</h2>_
+_<h2>2. Ajouter "ServerName localhost" dans le fichier de configuration d'Apache</h2>_
 
 
-    root@debian# apt-get install php5-common libapache2-mod-php5 php5-cli
+    root@debian# echo "ServerName localhost" >>/etc/apache2/apache2.conf
 
 _<h2>3. Redémarrer le serveur Apache</h2>_
 
@@ -44,9 +49,11 @@ _<h2>5. Installation de MongoDB 3.x.x (dernière version disponible)</h2>_
 _<h2>6. Extension PHP(PHP-Pear, PHP-Dev) pour le support de MongoDB</h2>_
 
 
-    root@debian# apt-get install php-pear
-    root@debian# apt-get install php5-dev
+    root@debian# apt-get update
+    root@debian# apt-get upgrade
+    root@debian# apt-get install php-pear php5-cli php5-dev
     root@debian# pecl install mongo
+    root@debian# pecl install mongodb
 
 *Ajouter l'extension "Mongo" dans le fichier de configuration pour l'interpréteur PHP en ligne de commande:*
 
@@ -104,3 +111,10 @@ NB: Les fichiers de la base FileMaker doivent être placé dans le dossier "file
 La commande va scanner dans le dossier défini et importer le contenu des fichiers xml détecté.
 
 Les fichiers importés seront sauvegardé dans un sous-dossier appelé "treated", les données qui n'ont pas pu être importé seront sauvegardé dans un sous-dossier appelé "not_imported" sous forme d'un fichier texte.
+
+_<h2>9. Installer PHPMyAdmin (pour le module SIP)</h2>_
+
+
+    root@debian# apt-get install phpmyadmin
+    root@debian# sudo ln -s /usr/share/phpmyadmin/ /var/www/html/phpmyadmin
+    
