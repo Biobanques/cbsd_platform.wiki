@@ -12,7 +12,7 @@ Le filtre "OU" est disponible lorsque la question est de type "input", il suffit
 
 [[images/listefiches.png|alt=listefiches]]
 
-Possibilité d'exporter le résultat de la recherche en format CSV ou en SQL.
+Possibilité d'exporter le résultat de la recherche en format CSV.
 
 
 [[images/export_csv.png|alt=export_csv]]
