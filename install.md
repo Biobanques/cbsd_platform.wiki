@@ -18,7 +18,7 @@ _<h2>1. Installation Apache webserver, PHP5, Mysql</h2>_
     root@debian# apt-get update
     root@debian# upgrade
     root@debian# apt-get install php5
-    root@debian# php5-common mysql-server libapache2-mod-php5 php5-cli php5-mysql php5-curl
+    root@debian# php5-common mysql-server libapache2-mod-php5 php5-mysql php5-curl php-apc
 
 _<h2>2. Ajouter "ServerName localhost" dans le fichier de configuration d'Apache</h2>_
 
@@ -106,7 +106,18 @@ Ajoutez le cron tasks pour importer les items provenant de la base FileMaker. Pa
 
 */5 * * * * /var/www/html/cbsd_platform/webapp/protected/yiic importneuropathnominatif (fichiers nominatifs)
 
-NB: Les fichiers de la base FileMaker doivent être placé dans le dossier "files/anonyme" pour les données anonymes, et dans le dossier "files/nominatif" pour les données nominatifs (défini par défaut dans le CommonProperties.php).
+NB: Les fichiers de la base FileMaker doivent être placé dans le dossier "files/anonyme" pour les données anonymes, et dans le dossier "files/nominatif" pour les données nominatifs (ces chemins sont définis par défaut dans le CommonProperties.php).
+Il faudra alors créer les dossiers suivants:
+
+
+    root@debian# mkdir /var/www/html/cbsd_platform/webapp/protected/files
+    root@debian# mkdir /var/www/html/cbsd_platform/webapp/protected/files/anonyme
+    root@debian# mkdir /var/www/html/cbsd_platform/webapp/protected/files/anonyme/not_imported
+    root@debian# mkdir /var/www/html/cbsd_platform/webapp/protected/files/anonyme/treated
+    root@debian# mkdir /var/www/html/cbsd_platform/webapp/protected/files/nominatif
+    root@debian# mkdir /var/www/html/cbsd_platform/webapp/protected/files/nominatif/not_imported
+    root@debian# mkdir /var/www/html/cbsd_platform/webapp/protected/files/nominatif/saved
+    root@debian# mkdir /var/www/html/cbsd_platform/webapp/protected/files/nominatif/treated
 
 La commande va scanner dans le dossier défini et importer le contenu des fichiers xml détecté.
 
